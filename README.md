@@ -10,7 +10,6 @@
 - **[QuickDecide AI](https://quickdecide.net)** — Low-latency structured decision-making AI platform (<35ms CPU inference, published at ICNLP-AI-26)
 - **[Design Grove Studio](https://designgrovestudio.in)** — Custom UI/UX, interactive 3D architecture showcase, and headless WordPress REST API
 - **[Campus Niwas](https://campusniwas.com)** — Consumer search & rental platform with full end-to-end UI/UX and SEO
-- **[Aryabhatta IT Solutions](https://aryabhattait.com)** — Independent web development, software architecture, and AI automation consulting
 - **Social Scroll Stop** — Published Android app on Google Play
 
 ## Core Stack
